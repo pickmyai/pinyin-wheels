@@ -12,7 +12,7 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_RECORDINGS_DIR = Path('/Users/frankie/Pickmy Project/pinyin-wheels-complete-recordings-2026-09-28')
+DEFAULT_RECORDINGS_DIR = Path('/Users/frankie/Pickmy Project/_side-projects/pinyin-wheels-recordings-2026-09-28')
 OUTPUT_DIR = ROOT / 'assets/pinyin/audio/third-tone-v3'
 MANIFEST_FILE = OUTPUT_DIR / 'manifest.json'
 
